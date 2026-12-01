@@ -1,5 +1,5 @@
 function openMenu() {
-  document.body.classLIst += " menu--open"
+  document.body.classList += " menu--open"
 }
 
 function closeMenu() {
