@@ -78,6 +78,11 @@ li {
   border-radius: 4px;
 }
 
+.nav__links {
+  display: flex;
+  margin-left: auto;
+}
+
 .nav__link--primary:hover {
   text-decoration: none;
 }
